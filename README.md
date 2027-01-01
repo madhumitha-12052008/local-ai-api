@@ -4,8 +4,7 @@
 The Local AI-Powered CRUD API is a Python-based application that combines CRUD operations with a locally running AI model. It allows users to create, read, update and delete notes, and ask questions to an AI model without depending on external AI APIs.
 
 ## Technologies Used
-- Python
-- FastAPI
+- Pythongit clone https://github.com/madhumitha-12052008/local-ai-api.git FastAPI
 - SQLite
 - SQLAlchemy
 - Ollama
@@ -27,7 +26,7 @@ The Local AI-Powered CRUD API is a Python-based application that combines CRUD o
 
 ### 1. Clone the repository
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/madhumitha-12052008/local-ai-api.git
 cd local-ai-api
 ```
 
